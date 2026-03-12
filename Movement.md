@@ -1,4 +1,4 @@
-### How to use elements that move other elements
+How to use elements that move other elements
 
 ## Motor
 1. Make the structure you want to move
