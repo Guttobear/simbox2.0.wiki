@@ -4,3 +4,8 @@ Things that need you to make a structure to work.
 <img width="186" height="218" alt="Screenshot 2026-03-12 9 23 02 AM" src="https://github.com/user-attachments/assets/4d4e460b-59d4-4389-a55d-b9a6aba808b1" />
 
 To make a windmill, place the windmill hub and then put windmill blades around it (more blades = more power). In order to make it output electricity, put a windmill generator under the hub, then connect it to your circuit. To turn it on click on it with the toggle element. 
+
+## Cannon
+<img width="120" height="144" alt="Screenshot 2026-03-12 9 27 15 AM" src="https://github.com/user-attachments/assets/f48f027a-3998-4bc9-9680-e743822e03bf" />
+
+To make a cannon place down the cannon element, then in the direction you want it to shoot, place cannon barrels. To change the power right click it and move the slider. Turn it on by using the toggle element. (The wheels that are in the image are not needed)
