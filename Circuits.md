@@ -41,6 +41,6 @@ More to be added
 # Advanced electrical mechanisms
 
 ## Single‑Pole Double‑Throw switch (SPDT)
-You can make this by using a motor and setting the max and min angles to be where you want the path to go. 
+You can make this by using a [motor](https://github.com/Guttobear/simbox2.0/wiki/Movement#motor) and setting the max and min angles to be where you want the path to go. 
 <img width="240" height="133" alt="Screenshot 2026-03-12 9 03 31 AM" src="https://github.com/user-attachments/assets/0d9e7dd4-9057-4984-b5cc-c58214fd0b96" />
 
