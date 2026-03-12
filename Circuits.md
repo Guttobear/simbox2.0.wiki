@@ -26,7 +26,7 @@ Timers allow electricty to pass after a set delay. You can set this delay by rig
 This acts like a timer, but temporary. Activate it by using the toggle element and change the delay by right clicking it. 
 
 ## Windmill
-A windmill is like a battery but more realistic and cool looking. To see how to make one, refer to here(make link).
+A windmill is like a battery but more realistic and cool looking. To see how to make one, refer to [here](https://github.com/Guttobear/simbox2.0/wiki/Modules#windmill).
 
 # Outputs
 
