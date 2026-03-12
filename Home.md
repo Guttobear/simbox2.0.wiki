@@ -5,7 +5,7 @@
 
 
 **Guides:**
-* Circuits
+* [Circuts](https://github.com/Guttobear/simbox2.0/wiki/Circuts)
 * Movement
 * Modules
 * Controls
