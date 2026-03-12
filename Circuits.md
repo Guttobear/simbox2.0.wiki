@@ -1,9 +1,9 @@
-# Circuits
 
 ***
-Before we look at how to make circuits, let's see the components of them!
+
 
 # Circuit Components
+Before we look at how to make circuits, let's see the components of them!
 ## Copper
 
 Copper is the main way to transport electricity.
