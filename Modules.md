@@ -16,6 +16,8 @@ To make a cannon, place the cannon element, then in the direction you want it to
 To make a laser cannon, place the laser cannon element, then in the direction you want it to shoot (right and up directions are bugged, so visually they don't shoot), place laser cannon barrels. Right-click it to change the method of shooting. Use the toggle element to turn it on. 
 
 ## Missile
-<img width="120" height="171" alt="Screenshot 2026-03-12 10 56 55 AM" src="https://github.com/user-attachments/assets/ed29c542-1c92-4d44-83ba-dba56bb9857f" />
+<img width="120" height="171" alt="Screenshot 2026-03-12 10 59 40 AM" src="https://github.com/user-attachments/assets/b8aa7633-ecd0-4390-a22c-8923808336a1" />
 
-To make a missile, place the thruster at the bottom center, then on the left and right of it, place flaps, on top of the thruster, place 2 fuel tanks, then a control section, then a warhead, and lastly a guidance dome. To launch it, right-click on the control section and select your target. After selecting your target, click launch.  
+
+Place the thruster at the bottom center. On each side of the thruster, stack two flaps vertically. Moving upward from the thruster, attach the following components in order: two fuel tanks, a control section, a warhead, and a guidance dome.
+To launch, right-click the control section, select your target, then click Launch.
