@@ -7,7 +7,7 @@
 **Guides:**
 * [Circuts](https://github.com/Guttobear/simbox2.0/wiki/Circuits)
 * [Movement](https://github.com/Guttobear/simbox2.0/wiki/Movement)
-* Modules
+* [Modules](https://github.com/Guttobear/simbox2.0/wiki/Modules)
 * Controls
 * Terminal
 
