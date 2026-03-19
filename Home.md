@@ -8,6 +8,6 @@
 * [Circuts](https://github.com/Guttobear/simbox2.0/wiki/Circuits)
 * [Movement](https://github.com/Guttobear/simbox2.0/wiki/Movement)
 * [Modules](https://github.com/Guttobear/simbox2.0/wiki/Modules)
-* Controls
+* [Controls](https://github.com/Guttobear/simbox2.0/wiki/Controls#controls)
 * Terminal
 
