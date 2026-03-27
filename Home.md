@@ -10,5 +10,3 @@
 * [Modules](https://github.com/Guttobear/simbox2.0/wiki/Modules)
 * [Controls](https://github.com/Guttobear/simbox2.0/wiki/Controls#controls)
 * [Terminal](https://github.com/Guttobear/simbox2.0/wiki/Terminal)
-* Food
-
